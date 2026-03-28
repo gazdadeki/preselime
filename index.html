@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Karic - Profesionalne usluge selidbe. Lokalne i medjunarodne selidbe, pakovanje, transport i skladištenje. Zatražite besplatnu procenu.">
+  <meta name="keywords" content="selidbe, selidbe Beograd, transport nameštaja, pakovanje, medjunarodne selidbe, lokalne selidbe, skladištenje, seljakanje, Karic selidbe">
+  <meta property="og:title" content="Karic | Usluge Selidbe">
+  <meta property="og:description" content="Profesionalne usluge selidbe - lokalne i medjunarodne selidbe, pakovanje, transport i skladištenje.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://karic.example.com">
+  <meta property="og:image" content="https://picsum.photos/1200/630?random=10">
+  <link rel="canonical" href="https://karic.example.com">
+  <title>Karic | Usluge Selidbe</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Preskoči na sadržaj</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Karic - Početna">KARIC</a>
+
+      <nav aria-label="Glavna navigacija">
+        <ul id="nav-menu" class="nav-list" role="list">
+          <li><a href="#about" class="nav-link" data-i18n="nav.about">O nama</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav.services">Usluge</a></li>
+          <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Iskustvo</a></li>
+          <li><a href="#pricing" class="nav-link" data-i18n="nav.pricing">Cenovnik</a></li>
+          <li><a href="#faq" class="nav-link" data-i18n="nav.faq">Pitanja</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Kontakt</a></li>
+          <li class="nav-list__lang">
+            <div class="lang-switcher" role="group" aria-label="Izbor jezika">
+              <button class="lang-btn active" data-lang="sr" aria-label="Srpski">SR</button>
+              <button class="lang-btn" data-lang="ru" aria-label="Русский">RU</button>
+              <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+381601234567" class="header__phone" aria-label="Pozovite nas">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="header__phone-text" data-i18n="cta.call">Pozovite</span>
+        </a>
+        <button class="hamburger" aria-expanded="false" aria-controls="nav-menu" aria-label="Otvori meni">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="hero" class="hero" aria-label="Istaknute fotografije">
+      <div class="slider" role="region" aria-roledescription="carousel" aria-label="Galerija slika">
+        <div class="slider__track">
+          <div class="slider__slide" role="group" aria-roledescription="slide" aria-label="Slajd 1 od 3">
+            <img src="assets/images/hero-1.jpg" alt="Radnik pored natovarenog kombija" width="1600" height="2844">
+          </div>
+          <div class="slider__slide" role="group" aria-roledescription="slide" aria-label="Slajd 2 od 3">
+            <img src="assets/images/hero-2.jpg" alt="Utovar kutija u kombi" loading="lazy" width="1600" height="2399">
+          </div>
+          <div class="slider__slide" role="group" aria-roledescription="slide" aria-label="Slajd 3 od 3">
+            <img src="assets/images/hero-3.jpg" alt="Tim utovara nameštaj u kamion" loading="lazy" width="1600" height="1064">
+          </div>
+        </div>
+        <button class="slider__btn slider__btn--prev" aria-label="Prethodni slajd">&#10094;</button>
+        <button class="slider__btn slider__btn--next" aria-label="Sledeći slajd">&#10095;</button>
+        <div class="slider__dots" role="tablist" aria-label="Indikatori slajdova"></div>
+      </div>
+      <div class="hero__overlay">
+        <h1 data-i18n="hero.title">Karic Selidbe</h1>
+        <p data-i18n="hero.subtitle">Vaš pouzdan partner za svaku selidbu</p>
+        <a href="#services" class="btn btn--primary btn--lg" data-i18n="hero.cta">Pogledajte usluge</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section" aria-labelledby="about-heading" data-animate>
+      <div class="container">
+        <div class="about__split">
+          <div class="about__media">
+            <img src="assets/images/about.jpg" alt="Naš tim na poslu" loading="lazy" width="800" height="1200">
+          </div>
+          <div class="about__body">
+            <span class="section__badge" data-i18n="about.badge">Ko smo mi</span>
+            <h2 id="about-heading" data-i18n="about.title">O nama</h2>
+            <p data-i18n="about.p1">Karic Selidbe je porodična firma sa dugogodišnjom tradicijom u pružanju profesionalnih usluga selidbe. Naš tim čine iskusni i obučeni radnici koji će se pobrinuti da vaše stvari stignu na odredište sigurno i na vreme.</p>
+            <p data-i18n="about.p2">Bilo da se selite u okviru grada, u drugi grad ili u inostranstvo, mi smo tu da vam olakšamo ceo proces. Od pakovanja i utovara do transporta i raspakivanja — brinemo o svakom detalju vaše selidbe.</p>
+            <a href="#contact" class="btn btn--primary" data-i18n="about.cta">Zatražite ponudu</a>
+          </div>
+        </div>
+        <div class="about__stats">
+          <div class="about__stat">
+            <span class="about__stat-number">15+</span>
+            <span class="about__stat-label" data-i18n="about.stat1">Godina iskustva</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number">5k+</span>
+            <span class="about__stat-label" data-i18n="about.stat2">Uspešnih selidbi</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number">50+</span>
+            <span class="about__stat-label" data-i18n="about.stat3">Zaposlenih</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number">20+</span>
+            <span class="about__stat-label" data-i18n="about.stat4">Vozila u floti</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services section section--alt" aria-labelledby="services-heading" data-animate>
+      <div class="container">
+        <span class="section__badge" data-i18n="services.badge">Šta nudimo</span>
+        <h2 id="services-heading" data-i18n="services.title">Naše usluge</h2>
+        <p class="section__subtitle" data-i18n="services.subtitle">Kompletna rešenja za vaš bezbrižan preseljenje</p>
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3 data-i18n="services.s1.title">Lokalne selidbe</h3>
+            <p data-i18n="services.s1.desc">Selidbe u okviru grada i okoline. Brza i efikasna usluga od vrata do vrata.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+            </div>
+            <h3 data-i18n="services.s2.title">Medjugradske selidbe</h3>
+            <p data-i18n="services.s2.desc">Transport vaših stvari izmedju gradova sa punom zaštitom i osiguranjem.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 data-i18n="services.s3.title">Medjunarodne selidbe</h3>
+            <p data-i18n="services.s3.desc">Organizujemo selidbe u inostranstvo sa kompletnom carinskom dokumentacijom.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3 data-i18n="services.s4.title">Pakovanje i zaštita</h3>
+            <p data-i18n="services.s4.desc">Profesionalno pakovanje sa kvalitetnim materijalima za maksimalnu zaštitu.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+            </div>
+            <h3 data-i18n="services.s5.title">Skladištenje</h3>
+            <p data-i18n="services.s5.desc">Sigurno i čisto skladište za kratkoročno i dugoročno čuvanje vaših stvari.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 data-i18n="services.s6.title">Montaža i demontaža</h3>
+            <p data-i18n="services.s6.desc">Demontaža i ponovna montaža nameštaja, kuhinja, ormara i ostale opreme.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="experience section" aria-labelledby="experience-heading" data-animate>
+      <div class="container">
+        <span class="section__badge" data-i18n="experience.badge">Zašto mi</span>
+        <h2 id="experience-heading" data-i18n="experience.title">Iskustvo u radu</h2>
+        <p class="section__subtitle" data-i18n="experience.subtitle">Hiljade uspešnih selidbi i zadovoljnih klijenata</p>
+        <div class="experience__content">
+          <div class="experience__info">
+            <h3 data-i18n="experience.years.title">15+ godina iskustva</h3>
+            <p data-i18n="experience.years.desc">Sa više od 15 godina u branši selidbi, izvršili smo hiljade uspešnih selidbi. Naš tim je obučen za rukovanje svim vrstama predmeta — od kućnog nameštaja do osetljive elektronike i antikviteta.</p>
+          </div>
+          <div class="experience__products">
+            <h3 data-i18n="experience.products.title">Oprema i materijali</h3>
+            <ul class="experience__product-list">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                <span data-i18n="experience.p1">Zaštitne kutije</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M2 12h20"/></svg>
+                <span data-i18n="experience.p2">Stretch folija</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <span data-i18n="experience.p3">Penasti omotači</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6H5v11"/><path d="M5 12h10l4 5h-4"/></svg>
+                <span data-i18n="experience.p4">Kolica i rampe</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                <span data-i18n="experience.p5">Kamioni raznih veličina</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                <span data-i18n="experience.p6">Oprema za dizanje</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing section section--alt" aria-labelledby="pricing-heading" data-animate>
+      <div class="container">
+        <span class="section__badge" data-i18n="pricing.badge">Cene</span>
+        <h2 id="pricing-heading" data-i18n="pricing.title">Cenovnik</h2>
+        <p class="section__subtitle" data-i18n="pricing.subtitle">Transparentne cene bez skrivenih troškova</p>
+        <a href="assets/price-list.pdf" download class="btn btn--secondary pricing__download" data-i18n="pricing.download">
+          Preuzmite kompletan cenovnik (PDF)
+        </a>
+
+        <h3 class="pricing__group-title" data-i18n="pricing.fixed.heading">Fiksne cene</h3>
+        <div class="pricing__categories">
+          <div class="pricing__category">
+            <h4 data-i18n="pricing.cat1.title">Pakovanje i materijal</h4>
+            <dl class="pricing__items">
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat1.i1">Pakovanje (po sobi)</dt>
+                <dd>3.000 RSD</dd>
+              </div>
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat1.i2">Materijal za pakovanje</dt>
+                <dd>2.000 RSD</dd>
+              </div>
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat1.i3">Montaža / demontaža nameštaja</dt>
+                <dd>5.000 RSD</dd>
+              </div>
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat1.i4">Zaštita podova i zidova</dt>
+                <dd>1.500 RSD</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="pricing__category">
+            <h4 data-i18n="pricing.cat2.title">Skladištenje</h4>
+            <dl class="pricing__items">
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat2.i1">Mali boks (5m²)</dt>
+                <dd>5.000 RSD/mes.</dd>
+              </div>
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat2.i2">Srednji boks (10m²)</dt>
+                <dd>8.000 RSD/mes.</dd>
+              </div>
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat2.i3">Veliki boks (20m²)</dt>
+                <dd>14.000 RSD/mes.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="pricing__category">
+            <h4 data-i18n="pricing.cat3.title">Transport</h4>
+            <dl class="pricing__items">
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat3.i1">Kombi (do 10m³)</dt>
+                <dd>4.000 RSD/h</dd>
+              </div>
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat3.i2">Kamion (do 20m³)</dt>
+                <dd>6.000 RSD/h</dd>
+              </div>
+              <div class="pricing__row">
+                <dt data-i18n="pricing.cat3.i3">Radnik (po satu)</dt>
+                <dd>1.500 RSD/h</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <h3 class="pricing__group-title" data-i18n="pricing.custom.heading">Cena po dogovoru</h3>
+        <p class="pricing__group-desc" data-i18n="pricing.custom.desc">Ove usluge zahtevaju individualni pristup. Kontaktirajte nas za besplatnu procenu.</p>
+        <div class="pricing__custom">
+          <div class="pricing__custom-list">
+            <div class="pricing__custom-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              <div>
+                <strong data-i18n="pricing.cust1.title">Selidba stana</strong>
+                <span data-i18n="pricing.cust1.desc">Garsonjera, dvosoban, trosoban — cena zavisi od sprata, lifta i udaljenosti</span>
+              </div>
+            </div>
+            <div class="pricing__custom-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 7V5a4 4 0 0 0-8 0v2"/></svg>
+              <div>
+                <strong data-i18n="pricing.cust2.title">Selidba kuće</strong>
+                <span data-i18n="pricing.cust2.desc">Zavisno od veličine kuće, pristupa i količine stvari</span>
+              </div>
+            </div>
+            <div class="pricing__custom-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <div>
+                <strong data-i18n="pricing.cust3.title">Medjunarodna selidba</strong>
+                <span data-i18n="pricing.cust3.desc">Cena zavisi od destinacije, carine i zapremine</span>
+              </div>
+            </div>
+            <div class="pricing__custom-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h8"/><path d="M8 15h4"/></svg>
+              <div>
+                <strong data-i18n="pricing.cust4.title">Selidba kancelarije</strong>
+                <span data-i18n="pricing.cust4.desc">Poslovni prostori, IT oprema, arhiva — po dogovoru</span>
+              </div>
+            </div>
+          </div>
+          <div class="pricing__custom-cta">
+            <p data-i18n="pricing.custom.cta.text">Pozovite nas za besplatnu procenu vaše selidbe</p>
+            <a href="tel:+381601234567" class="btn btn--primary" data-i18n="pricing.custom.cta.btn">Pozovite za ponudu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq section" aria-labelledby="faq-heading" data-animate>
+      <div class="container">
+        <span class="section__badge" data-i18n="faq.badge">Pitanja</span>
+        <h2 id="faq-heading" data-i18n="faq.title">Često postavljana pitanja</h2>
+        <p class="section__subtitle" data-i18n="faq.subtitle">Odgovori na najčešća pitanja o našim uslugama</p>
+
+        <div class="faq__list">
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-a1" data-i18n="faq.q1">Koliko unapred treba da zakažem selidbu?</button>
+            <div class="faq__answer" id="faq-a1" aria-hidden="true">
+              <p data-i18n="faq.a1">Preporučujemo zakazivanje najmanje 7 dana unapred, posebno za vikende i početak/kraj meseca kada je potražnja najveća. Za hitne selidbe, kontaktirajte nas i potrudićemo se da vam izadjemo u susret.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-a2" data-i18n="faq.q2">Da li je procena cene besplatna?</button>
+            <div class="faq__answer" id="faq-a2" aria-hidden="true">
+              <p data-i18n="faq.a2">Da, procena je potpuno besplatna i bez obaveza. Naš tim će doći na vašu adresu, pregledati stvari i dati vam preciznu ponudu za selidbu.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-a3" data-i18n="faq.q3">Da li pružate materijal za pakovanje?</button>
+            <div class="faq__answer" id="faq-a3" aria-hidden="true">
+              <p data-i18n="faq.a3">Da, obezbedjujemo sve potrebne materijale — kutije, stretch foliju, penaste omotače, selotejp i zaštitne pokrivače. Materijal se može naručiti zasebno ili kao deo kompletne usluge pakovanja.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-a4" data-i18n="faq.q4">Da li su moje stvari osigurane tokom selidbe?</button>
+            <div class="faq__answer" id="faq-a4" aria-hidden="true">
+              <p data-i18n="faq.a4">Da, sve selidbe su pokrivene osnovnim osiguranjem. Za vrednije predmete nudimo dodatno osiguranje po dogovoru. Vaša sigurnost i mir su nam prioritet.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-a5" data-i18n="faq.q5">Da li radite i vikendom?</button>
+            <div class="faq__answer" id="faq-a5" aria-hidden="true">
+              <p data-i18n="faq.a5">Da, radimo subotom od 08:00 do 16:00. Nedeljom radimo po dogovoru za hitne situacije. Kontaktirajte nas za više informacija o raspoloživosti.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-a6" data-i18n="faq.q6">Koje vrste selidbi obavljate?</button>
+            <div class="faq__answer" id="faq-a6" aria-hidden="true">
+              <p data-i18n="faq.a6">Obavljamo lokalne, medjugradske i medjunarodne selidbe. Takodje nudimo selidbe kancelarija, poslovnog prostora, teških i kabastih predmeta, kao i specijalizovan transport osetljive opreme.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section section--alt" aria-labelledby="contact-heading" data-animate>
+      <div class="container">
+        <span class="section__badge" data-i18n="contact.badge">Javite nam se</span>
+        <h2 id="contact-heading" data-i18n="contact.title">Kontakt</h2>
+        <p class="section__subtitle" data-i18n="contact.subtitle">Zatražite besplatnu procenu za vašu selidbu</p>
+        <div class="contact__cards">
+          <a href="tel:+381601234567" class="contact__card" aria-label="Pozovite nas: +381 60 123 4567">
+            <div class="contact__card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <span class="contact__card-label" data-i18n="contact.phone.label">Telefon</span>
+            <span class="contact__card-value">+381 60 123 4567</span>
+          </a>
+          <a href="mailto:info@karic-selidbe.example" class="contact__card" aria-label="Pošaljite email: info@karic-selidbe.example">
+            <div class="contact__card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <span class="contact__card-label">Email</span>
+            <span class="contact__card-value">info@karic-selidbe.example</span>
+          </a>
+          <address class="contact__card">
+            <div class="contact__card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <span class="contact__card-label" data-i18n="contact.address.label">Adresa</span>
+            <span class="contact__card-value" data-i18n="contact.address.value">Bulevar Kralja Aleksandra 100, Beograd</span>
+          </address>
+          <div class="contact__card">
+            <div class="contact__card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <span class="contact__card-label" data-i18n="contact.hours.title">Radno vreme</span>
+            <span class="contact__card-value"><span data-i18n="contact.hours.weekdays">Pon - Pet</span>: 07–20h</span>
+            <span class="contact__card-value"><span data-i18n="contact.hours.saturday">Sub</span>: 08–16h</span>
+            <span class="contact__card-value contact__card-value--muted"><span data-i18n="contact.hours.sunday">Ned</span>: <span data-i18n="contact.hours.closed">Po dogovoru</span></span>
+          </div>
+        </div>
+        <div class="contact__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2830.1684668875957!2d20.4568974!3d44.8176009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475a7ab4a4c1e0ed%3A0x1!2sBelgrade!5e0!3m2!1sen!2srs!4v1"
+            width="100%" height="350"
+            style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Naša lokacija na Google mapi"
+            data-i18n-title="contact.map.title">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__actions">
+        <a href="tel:+381601234567" class="btn btn--primary" aria-label="Pozovite nas">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span data-i18n="footer.call">Brzi poziv</span>
+        </a>
+        <a href="mailto:info@karic-selidbe.example" class="btn btn--secondary" aria-label="Pošaljite email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span data-i18n="footer.email">Pošaljite email</span>
+        </a>
+      </div>
+      <div class="footer__legal">
+        <a href="assets/privacy-policy.pdf" download data-i18n="footer.privacy">Politika privatnosti</a>
+        <a href="assets/copyright.pdf" download data-i18n="footer.copyright">Autorska prava</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Karic Selidbe. <span data-i18n="footer.rights">Sva prava zadržana.</span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
